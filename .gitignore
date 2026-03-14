@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+backend/portfolio.db
+backend/server.log
+
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+build/
